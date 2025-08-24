@@ -45,7 +45,7 @@ const FooterSection = () => {
 
 
                 <div className="copyright-box">
-                    <p>Copyright © 2025 Spylt - All Rights Reserved</p>
+                    <p>© 2025 Spylt - All Rights Reserved</p>
                 </div>
 
             </div>
